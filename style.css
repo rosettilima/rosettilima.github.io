@@ -205,6 +205,23 @@ td{font-weight:700;font-variant-numeric:tabular-nums}
 .tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{border:1.5px solid var(--black);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
 
+
+/* Trabalhos */
+.work{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+.feed,.folio{border-radius:var(--r-xl);padding:clamp(20px,3vw,32px);background:var(--glass-strong)}
+.lg .feed,.lg .folio{backdrop-filter:url(#lg) blur(10px) saturate(1.6)}
+.feed-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.feed h3,.folio h3{font-size:24px;font-weight:900;letter-spacing:-.02em}
+.btn-sm{min-height:44px;padding:0 20px;font-size:15px}
+.feed-frame{display:block;width:100%;height:600px;border:0;border-radius:var(--r-md);background:#fff}
+.folio p{color:var(--mute);margin:8px 0 18px;max-width:40ch}
+.folio-list{list-style:none;margin-bottom:22px;border-top:1px solid var(--line)}
+.folio-list a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.01em;transition:padding .25s var(--ease)}
+.folio-list a::after{content:"";width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);flex:none}
+.folio-list a:hover{padding-left:10px}
+@media (max-width:900px){.work{grid-template-columns:1fr}.feed-frame{height:520px}}
+@media (max-width:560px){.feed-frame{height:440px}}
+
 /* Contato */
 .contact{background:var(--black);color:var(--white);border-radius:var(--r-xl);padding:clamp(32px,6vw,80px);position:relative;overflow:hidden}
 .contact::before{content:"";position:absolute;width:420px;height:420px;border:40px solid #fff;border-radius:50%;right:-160px;bottom:-200px;opacity:.12}
